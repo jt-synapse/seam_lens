@@ -1,0 +1,110 @@
+{
+  "querySessionId": "10000000-0000-4000-8000-999999999999",
+  "queryStatus": "ok",
+  "extractedProfile": {
+    "silhouette": {
+      "ease_level": "close_fitting",
+      "overall_shape": "fit_and_flare",
+      "garment_length": "midi"
+    },
+    "schema_version": 1,
+    "garment_category": "dress",
+    "skirt_and_hemline": {
+      "pockets": [
+        "in_seam"
+      ],
+      "tier_count": 1,
+      "slit_detail": "none",
+      "hemline_shape": "straight_level",
+      "has_skirt_section": true,
+      "skirt_construction": "gathered_rectangle"
+    },
+    "bodice_and_neckline": {
+      "back_detail": "closed_solid",
+      "collar_type": "none",
+      "neckline_type": "square",
+      "neckline_depth": "modest_mid",
+      "waist_definition": "natural_seam",
+      "shaping_darts_seams": [
+        "bust_dart",
+        "waist_dart"
+      ]
+    },
+    "sleeves_and_armscye": {
+      "cuff_finish": "elastic_casing",
+      "sleeve_style": "puff_gathered_cap",
+      "sleeve_length": "elbow",
+      "armscye_construction": "set_in"
+    },
+    "closures_and_details": {
+      "primary_closure": "invisible_zip_back",
+      "finish_structure": "lined_bodice"
+    },
+    "structural_nuance_notes": {
+      "skirt_hemline": "Gathered midi skirt panel at natural waist with deep in-seam pockets",
+      "bodice_neckline": "Faced square neckline with front bust darts and waist darts",
+      "sleeves_armscye": "Set-in puff sleeve with gathered shoulder cap and elastic elbow casing",
+      "overall_drape_and_proportions": "Close-fitting woven bodice with full gathered midi skirt"
+    },
+    "substrate_compatibility": "woven"
+  },
+  "warnings": [],
+  "relaxationHints": [],
+  "results": [
+    {
+      "patternId": "10000000-0000-4000-8000-000000000001",
+      "viewId": "10000000-0000-4000-8000-000000000004",
+      "viewLabel": "View A — Square-Neck Puff Midi",
+      "secondaryViewCount": 1,
+      "garmentCategory": "dress",
+      "title": "Solène Square-Neck Midi Dress",
+      "makerName": "Maison Verveine",
+      "coverImageUrl": "/catalog-media/maison-verveine/solene-square-puff-midi-dress/view_a_puff_midi-cover.webp",
+      "flatFrontImageUrl": "/catalog-media/maison-verveine/solene-square-puff-midi-dress/view_a_puff_midi-flat-front.webp",
+      "flatBackImageUrl": "/catalog-media/maison-verveine/solene-square-puff-midi-dress/view_a_puff_midi-flat-back.webp",
+      "matchedSizeBandId": "10000000-0000-4000-8000-000000000002",
+      "priceCents": 1800,
+      "currency": "USD",
+      "bustRangeIn": [
+        32,
+        62
+      ],
+      "hipRangeIn": [
+        34,
+        64
+      ],
+      "designerSizeLabel": "US 0–20 (B/C Cup) / US 14–34 (C–H Cup)",
+      "substrateType": "woven",
+      "formats": [
+        "pdf_a4_letter",
+        "pdf_a0",
+        "projector"
+      ],
+      "skillLevel": "intermediate",
+      "totalScore": 1,
+      "matchedChips": [
+        {
+          "kind": "matched",
+          "slot": "neckline_type",
+          "label": "Modest Mid Square Neckline"
+        },
+        {
+          "kind": "matched",
+          "slot": "shaping_darts_seams",
+          "label": "Bust + Waist Darts"
+        },
+        {
+          "kind": "matched",
+          "slot": "sleeve_style",
+          "label": "Elbow Puff Sleeve"
+        },
+        {
+          "kind": "matched",
+          "slot": "skirt_construction",
+          "label": "Gathered Midi Skirt"
+        }
+      ],
+      "diffChips": []
+    }
+  ]
+}
