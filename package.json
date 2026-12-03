@@ -6,6 +6,7 @@
     "dev": "bun --bun next dev",
     "demo": "bun --no-env-file scripts/demo/start.ts",
     "db:seed": "bun scripts/db-seed.ts",
+    "eval:client-review": "bun scripts/eval/client-review.ts",
     "eval:benchmark": "bun scripts/eval/run-benchmark.ts",
     "build": "bun --bun next build",
     "start": "bun --bun next start",

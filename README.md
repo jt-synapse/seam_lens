@@ -70,6 +70,18 @@ Each photo starts in a new browser context. The runner measures from submission 
 
 Both modes accept `--out DIRECTORY`. The CLI returns 0 on a passing benchmark and 1 on a failed gate or missing release evidence. A missing staging dataset produces a pending report. Hosted Auth, Storage, and the import-to-takedown acceptance flow are tracked separately. [Release checklist](docs/superpowers/plans/2026-11-22-seamlens-studio-v1.md#implementation-checklist)
 
+## Compare Steph’s shirtdress and Henley examples
+
+Use two approved reference photos, in shirtdress then Henley order. Set `SEAMLENS_STAGING_URL` and `DATABASE_URL` for the same staging deployment configured with live Gemini. The browser uses Chrome or `SEAMLENS_CHROME_PATH`. From this checkout, run:
+
+```sh
+bun run eval:client-review /path/to/shirtdress.jpg /path/to/henley.jpg
+```
+
+This opens a fresh browser session per photo, searches the full silhouette with filters clear, then switches the Henley to bodice and neckline in the same session. It checks model IDs in the staging database. A repeat can reuse a cached live extraction. Each run writes its own side-by-side Markdown review under `eval/reports/` with extracted profiles, warnings, displayed top-three patterns, winning views and card explanations. Exit 0 means all three observations were captured, including any empty result sets. A failed observation returns a nonzero exit and the report preserves completed observations.
+
+Use the [four-pattern inventory](eval/client-pattern-inventory.md) to reconcile the results with published views, maker permissions and Steph’s eventual grades. Release acceptance continues to use the separate Stage B benchmark above.
+
 ## Repository map
 
 | Location | Contents |

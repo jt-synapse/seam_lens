@@ -28,7 +28,12 @@ async function measurePaint(page: Page, control: Locator, action: () => Promise<
     page.waitForResponse(r => new URL(r.url()).pathname === endpoint && r.request().method() === 'POST'),
     action(),
   ]);
-  if (!response.ok()) throw new Error(endpoint + ' returned HTTP ' + response.status());
+  if (!response.ok()) {
+    const body = await response.json().catch(() => null);
+    const detail = typeof body?.code === 'string' && typeof body?.message === 'string'
+      ? ' (' + body.code + '): ' + body.message : '';
+    throw new Error(endpoint + ' returned HTTP ' + response.status() + detail);
+  }
   const result: SearchExecutionResult = await response.json();
   const duration = await page.waitForFunction(() => performance.getEntriesByName('seamlens-results')[0]?.duration);
   const browserMs = await duration.jsonValue();
@@ -38,7 +43,7 @@ async function measurePaint(page: Page, control: Locator, action: () => Promise<
       JSON.stringify(visible) !== JSON.stringify(result.results.map(r => r.patternId))) {
     throw new Error('Painted results differ from the returned session or ranking');
   }
-  return { browserMs, rankedPatternIds:visible, sessionId:result.querySessionId,
+  return { result, browserMs, rankedPatternIds:visible, sessionId:result.querySessionId,
     request:kind === 'refine' ? response.request().postDataJSON() : null };
 }
 
@@ -49,6 +54,11 @@ export async function uploadInBrowser(page: Page, origin: string, image: string,
   await page.getByLabel('Part focus', {exact:true}).selectOption(focus);
   const submit = page.getByRole('button', {name:'Find patterns', exact:true});
   return measurePaint(page, submit, () => submit.click(), 'upload');
+}
+
+export async function focusHenleyBodice(page: Page) {
+  const control = page.locator('.discovery-focus').getByRole('button', {name:'Bodice & Neckline', exact:true});
+  return measurePaint(page, control, () => control.click(), 'refine');
 }
 
 // Toggle twice for a repeatable measurement, then leave the UI in the case's labeled filter state.
