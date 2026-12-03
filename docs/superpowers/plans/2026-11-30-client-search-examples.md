@@ -1,0 +1,41 @@
+# Using Stephanie’s search examples to evaluate SeamLens
+
+**30 November 2026 · Proposed plan for Josh and Stephanie**
+
+Use the two garment searches for a first review with Stephanie. They give us real examples of what she would be happy to sew from a reference photo. Use the third search to decide whether accessories belong in a future release. The email names six acceptable-looking results. It leaves their order, the best design views, acceptable alterations and image permissions open.
+
+## What Stephanie supplied
+
+| Search and PDF pages | Expected patterns in the email | What to check with Stephanie |
+| --- | --- | --- |
+| Belted, collared, button-front shirtdress, pp. 2–5 | Simplicity 8014, Megan Nielsen Matilda Shirt Dress, McCall’s M7351 | The examples preserve the shirt collar, front opening and defined waist across visibly different fabrics. Sleeve coverage, pockets and skirt shape vary. Which specific envelope view comes closest? Which differences can a sewist accept without redrafting? |
+| Fitted, long-sleeve Henley dress, pp. 6–7 | Seamwork Elli, pictured in dress length | The short center-front button placket distinguishes it from an ordinary long-sleeve dress. Would a similarly fitted dress without the placket be a miss? Would a Henley top be useful when the sewist selects bodice focus? |
+| Slouchy, single-strap shoulder bag, pp. 8–9 | Motif Studio Staple Sling and Mood Fabrics Boho Bow Bag | The curved opening, strap and soft body carry across leather-looking and cloth examples. Which differences in the handle or bow are acceptable? Was the bag meant to illustrate material independence, or does Stephanie want bag results at launch? |
+
+The bag image on page 1 repeats the page 8 reference. The six links on pages 3, 4, 5, 7 and 9 identify expected result listings. The query inputs are the subject photos. The construction cues above are observations to confirm with Stephanie. She explicitly says that visual search should concentrate on construction over materials.
+
+## What already exists
+
+| Area | Evidence and implication |
+| --- | --- |
+| Working search and results | PR #1 merged the v1 discovery flow. A sewist can upload a photo, refine by garment part, set project filters, compare cover images and technical flats, read matched and differing features, and open a maker listing. These are the screens to use in the review. |
+| Construction matching | The extractor asks for cut, seams and proportion and excludes color and print from structural notes. The profile already distinguishes a full button front from a partial placket. The full-silhouette comparison uses closure. The bodice-focused text and structured score omit an explicit closure field. The Henley gives us a way to measure whether that omission matters. |
+| Fabric and sewability | Knit/woven compatibility enters the regional text embeddings and the structured score, even with the optional fabric filter clear. The explicit filter limits which patterns are eligible. Test whether the inferred substrate crowds out a better construction match. Ask separately how Stephanie wants the explicit project filter to behave. |
+| Catalog operations | The curator can import approved maker records, review individual views and size bands, re-embed and publish. The demo contains 6 fictional makers, 18 patterns and 22 views. Its Marigold Belted Shirtdress can demonstrate the interface. The six linked products are external references and have no entries in that seed. |
+| Quality evidence | The Nov. 23 build report records 282 passing automated tests across the default and native database runs. In the Nov. 30 offline rerun, all 15 synthetic cases returned a relevant top-three result and zero same-print, wrong-cut distractors appeared in the top three. Arbitrary uploads in the local demo receive a sample profile. A live run with permissioned photos is needed to assess Stephanie’s examples. |
+
+The [README](../../../README.md) covers the demo and staging setup. The [construction profile](../../../src/modules/taxonomy/construction-profile.ts), [regional serializer](../../../src/modules/taxonomy/canonical-serializer.ts), and [structured scorer](../../../src/modules/taxonomy/scoring.ts) define how the app compares garments. See the [build status](../../status/SeamLens%20Studio%20Build%20Status.pdf) for the November 23 verification and the [pattern inventory](../../../eval/client-pattern-inventory.md) for the listings and permissions from Stephanie’s email.
+
+## Work in order
+
+1. **Josh and Stephanie — grade the examples.** Review the email photos alongside the individual design views. For each garment, record the must-have features, tolerable differences, a direct match (grade 2), a match needing a named minor alteration (grade 1), and a plausible wrong answer (grade 0), wherever each applies. Ask which view she would show first and why. If several views are equally useful, record a tie. Capture her answers on knit/woven and the launch scope of bags.
+2. **Curator — establish what the catalog can return.** Record the original link and maker for each suggested pattern, the exact design view, and whether we have an approved listing and permission to use its images. Obtain permission for the two query photos or use approved equivalents that Stephanie has regraded. For missing catalog targets, record a coverage gap. An approved substitute gets its own grade and identifier. Use the existing draft → review → publish workflow for eligible staging entries.
+3. **Engineering — run a small diagnostic before tuning.** Start with full-silhouette search, no filters, for each garment on staging with live extraction. Save the extracted profile, eligible target views, actual top three, winning view and card explanation. Repeat the Henley with bodice focus. Add a same-color or same-fabric wrong-cut example and a different-material right-cut example. Exercise the bag through the upload flow and record the user-facing response. Keep this small review separate from the 50-query minimum for the release benchmark.
+4. **Josh and Stephanie — review actual results side by side.** Proposed success for each garment is at least one Stephanie-approved eligible pattern in the first three, no agreed surface-only distractor there, and a card showing the qualifying view with an accurate construction explanation. Record all named targets’ ranks so the first hit cannot hide other misses. For a bag in v1, look for a clear scope message and no misleading garment cards. If Stephanie wants bags at launch, scope bag-specific attributes, catalog supply, filters, result cards and evaluation as a separate decision.
+5. **Engineering — fix the demonstrated cause and rerun.** If an expected view is missing, fix coverage first. If the photo profile misses the collar or partial placket, check extraction against the curator’s profile. If the correct profile still ranks poorly, inspect candidate retrieval, then the regional score. If the ranking is sound but the card hides the reason, adjust the explanation. Compare before and after on both garment cases and the existing smoke suite. Re-embed affected catalog views and regenerate query vectors if regional text changes. Retain independent cases for the release decision.
+
+## What remains before public launch
+
+The existing staging plan calls for **15–25 permissioned makers, 300–500 active dress/top views and 50–100 distinct human-graded reference photos** covering all four focus regions. It sets gates of at least 85% of queries with a relevant result in the top three, zero top-three print traps, cold upload-to-visible-results p95 under 3.5 seconds, and refinements under 100 ms with zero model calls. Hosted sign-in, storage, import through takedown and maker-click attribution also need verification. The saved Stage B report lists the missing permissioned dataset as the immediate blocker.
+
+**First milestone.** Bring Stephanie a two-row comparison showing the original garment photo, the view she would sew, the actual top three and her verdict. Record the bag decision alongside it. That review tells us whether the next investment belongs in catalog coverage, image interpretation, ranking or how results are explained.
