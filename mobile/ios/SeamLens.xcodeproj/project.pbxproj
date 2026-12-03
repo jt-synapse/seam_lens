@@ -1,0 +1,791 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		16D37CA511533D2616A4FCC0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9DDD788712BACF967D0E52E9 /* Assets.xcassets */; };
+		1DE02830903D7B6539EE9D6E /* empty.json in Resources */ = {isa = PBXBuildFile; fileRef = 5AEF07694CCEC8B95C44DCF7 /* empty.json */; };
+		24983E78B761CB41E8D0EF01 /* search.json in Resources */ = {isa = PBXBuildFile; fileRef = 5B82420174550B929DEDD797 /* search.json */; };
+		2B99E82DE1C0C717513DB7C7 /* DiscoveryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1E0785EA0F30D0E1F058B3A /* DiscoveryTests.swift */; };
+		2EAAF6881A1D2D04FA75F6AD /* view_a_puff_midi-flat-back.webp in Resources */ = {isa = PBXBuildFile; fileRef = 3FF48A9481DC44B65AB32067 /* view_a_puff_midi-flat-back.webp */; };
+		3AB6B482D52146B24B40FBA0 /* limited.json in Resources */ = {isa = PBXBuildFile; fileRef = BB178EA9AA5BD909C8AA342E /* limited.json */; };
+		3BB8F05FA34DD06F1835F4E3 /* refined.json in Resources */ = {isa = PBXBuildFile; fileRef = D4D7C3B964EA9413E6A2C55F /* refined.json */; };
+		41723765000E5B99053154D1 /* SearchAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = D70FA186140A8DE5DFA92909 /* SearchAPI.swift */; };
+		4B8A6058BC19F0D7A15669FC /* view_a_puff_midi-cover.webp in Resources */ = {isa = PBXBuildFile; fileRef = 0F8F35DF38CA1641860983DF /* view_a_puff_midi-cover.webp */; };
+		5549FC4B6F9C7CBAF80C2466 /* budget.json in Resources */ = {isa = PBXBuildFile; fileRef = 34B86A9375C44BD46C786141 /* budget.json */; };
+		583D69CC2A92E70CAEFD110C /* PhotoPreparation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02C2E79851502EFDE8C8B783 /* PhotoPreparation.swift */; };
+		5F0CB4A42513D3A204A3A7FD /* empty.json in Resources */ = {isa = PBXBuildFile; fileRef = 5AEF07694CCEC8B95C44DCF7 /* empty.json */; };
+		671AEEB77AF67459D068A400 /* refined.json in Resources */ = {isa = PBXBuildFile; fileRef = D4D7C3B964EA9413E6A2C55F /* refined.json */; };
+		6A837CFB6A333178565F1A3D /* view_a_cropped_square-cover.webp in Resources */ = {isa = PBXBuildFile; fileRef = B8CDDAB5423B8D1A6C576C93 /* view_a_cropped_square-cover.webp */; };
+		78620B3079765A43347E2989 /* RecoveryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0069C687948B142D223978E2 /* RecoveryTests.swift */; };
+		78718A8EF902E5E7786A77F0 /* Discovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B2F03B1E936A952A482A57A /* Discovery.swift */; };
+		79088B11B113B83486AB4039 /* square-neck-puff-midi.webp in Resources */ = {isa = PBXBuildFile; fileRef = A8EA8F97F1AD691A576D8F73 /* square-neck-puff-midi.webp */; };
+		8B30F2B36DDF0AD3B3513B80 /* expired.json in Resources */ = {isa = PBXBuildFile; fileRef = 6BE2118BAE3DE4BD04AE8788 /* expired.json */; };
+		9F70685C42701E92C6ABFBCF /* limited.json in Resources */ = {isa = PBXBuildFile; fileRef = BB178EA9AA5BD909C8AA342E /* limited.json */; };
+		A3CF1EB09AC2D968D02DF09D /* expired.json in Resources */ = {isa = PBXBuildFile; fileRef = 6BE2118BAE3DE4BD04AE8788 /* expired.json */; };
+		C3434369B548086E01D37D09 /* partial.json in Resources */ = {isa = PBXBuildFile; fileRef = 74BFF2F128A13FF2EFDCB966 /* partial.json */; };
+		C3FA5F7A1A30E8B470311A10 /* gallery.json in Resources */ = {isa = PBXBuildFile; fileRef = 7C9AD7546A766409A09B7B07 /* gallery.json */; };
+		CE707DE618CCD1A4DFB133F7 /* search.json in Resources */ = {isa = PBXBuildFile; fileRef = 5B82420174550B929DEDD797 /* search.json */; };
+		D7E633728F19864A6BDC36B6 /* budget.json in Resources */ = {isa = PBXBuildFile; fileRef = 34B86A9375C44BD46C786141 /* budget.json */; };
+		D88D484E521AAFB903AF0670 /* square-neck-puff-midi.webp in Resources */ = {isa = PBXBuildFile; fileRef = A8EA8F97F1AD691A576D8F73 /* square-neck-puff-midi.webp */; };
+		DA0818A538608C032858D81F /* SeamLensApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFE8AD70370B1B814C7235E2 /* SeamLensApp.swift */; };
+		E341C00C2624E29BA6FB02E1 /* partial.json in Resources */ = {isa = PBXBuildFile; fileRef = 74BFF2F128A13FF2EFDCB966 /* partial.json */; };
+		E81D4942FBE60958B27C65CB /* view_a_puff_midi-flat-front.webp in Resources */ = {isa = PBXBuildFile; fileRef = C206A60602602FD93D9988E3 /* view_a_puff_midi-flat-front.webp */; };
+		F1AB8B779FCEAF100B7D0799 /* gallery.json in Resources */ = {isa = PBXBuildFile; fileRef = 7C9AD7546A766409A09B7B07 /* gallery.json */; };
+		F377BB94B7BD547C810A0588 /* DiscoveryUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3649A5EDC3208DA20C357E93 /* DiscoveryUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0F379FA08C33270BABC58D4E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8F46EC330D3E09A7AA23FC34 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4E381B250CCCBAD1B3A979C0;
+			remoteInfo = SeamLens;
+		};
+		20D8639632CE0DE9CBFB064D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8F46EC330D3E09A7AA23FC34 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4E381B250CCCBAD1B3A979C0;
+			remoteInfo = SeamLens;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		003C8B91658EC92B9DAF4FAD /* SeamLensTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SeamLensTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0069C687948B142D223978E2 /* RecoveryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecoveryTests.swift; sourceTree = "<group>"; };
+		02C2E79851502EFDE8C8B783 /* PhotoPreparation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoPreparation.swift; sourceTree = "<group>"; };
+		0F8F35DF38CA1641860983DF /* view_a_puff_midi-cover.webp */ = {isa = PBXFileReference; path = "view_a_puff_midi-cover.webp"; sourceTree = "<group>"; };
+		15E748B4BAF1A169BB3A39A1 /* SeamLens.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = SeamLens.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2757523FFC73673FA1CF6686 /* SeamLensUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SeamLensUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		34B86A9375C44BD46C786141 /* budget.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = budget.json; sourceTree = "<group>"; };
+		3649A5EDC3208DA20C357E93 /* DiscoveryUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoveryUITests.swift; sourceTree = "<group>"; };
+		3FF48A9481DC44B65AB32067 /* view_a_puff_midi-flat-back.webp */ = {isa = PBXFileReference; path = "view_a_puff_midi-flat-back.webp"; sourceTree = "<group>"; };
+		5AEF07694CCEC8B95C44DCF7 /* empty.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = empty.json; sourceTree = "<group>"; };
+		5B2F03B1E936A952A482A57A /* Discovery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Discovery.swift; sourceTree = "<group>"; };
+		5B82420174550B929DEDD797 /* search.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = search.json; sourceTree = "<group>"; };
+		6BE2118BAE3DE4BD04AE8788 /* expired.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = expired.json; sourceTree = "<group>"; };
+		74BFF2F128A13FF2EFDCB966 /* partial.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = partial.json; sourceTree = "<group>"; };
+		7C9AD7546A766409A09B7B07 /* gallery.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = gallery.json; sourceTree = "<group>"; };
+		9DDD788712BACF967D0E52E9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A8EA8F97F1AD691A576D8F73 /* square-neck-puff-midi.webp */ = {isa = PBXFileReference; path = "square-neck-puff-midi.webp"; sourceTree = "<group>"; };
+		B8CDDAB5423B8D1A6C576C93 /* view_a_cropped_square-cover.webp */ = {isa = PBXFileReference; path = "view_a_cropped_square-cover.webp"; sourceTree = "<group>"; };
+		BB178EA9AA5BD909C8AA342E /* limited.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = limited.json; sourceTree = "<group>"; };
+		C206A60602602FD93D9988E3 /* view_a_puff_midi-flat-front.webp */ = {isa = PBXFileReference; path = "view_a_puff_midi-flat-front.webp"; sourceTree = "<group>"; };
+		D4D7C3B964EA9413E6A2C55F /* refined.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = refined.json; sourceTree = "<group>"; };
+		D70FA186140A8DE5DFA92909 /* SearchAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchAPI.swift; sourceTree = "<group>"; };
+		E1E0785EA0F30D0E1F058B3A /* DiscoveryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoveryTests.swift; sourceTree = "<group>"; };
+		EFE8AD70370B1B814C7235E2 /* SeamLensApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeamLensApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1EA204BC2477A560694BF6D2 /* archetypes */ = {
+			isa = PBXGroup;
+			children = (
+				A8EA8F97F1AD691A576D8F73 /* square-neck-puff-midi.webp */,
+			);
+			name = archetypes;
+			path = "../../public/catalog-media/archetypes";
+			sourceTree = "<group>";
+		};
+		334CC22F285A9C0AB2F99234 /* solene-square-puff-midi-dress */ = {
+			isa = PBXGroup;
+			children = (
+				0F8F35DF38CA1641860983DF /* view_a_puff_midi-cover.webp */,
+				3FF48A9481DC44B65AB32067 /* view_a_puff_midi-flat-back.webp */,
+				C206A60602602FD93D9988E3 /* view_a_puff_midi-flat-front.webp */,
+			);
+			name = "solene-square-puff-midi-dress";
+			path = "../../public/catalog-media/maison-verveine/solene-square-puff-midi-dress";
+			sourceTree = "<group>";
+		};
+		58BEDBFF94AD9DD9CA7063EF /* SeamLens */ = {
+			isa = PBXGroup;
+			children = (
+				9DDD788712BACF967D0E52E9 /* Assets.xcassets */,
+				5B2F03B1E936A952A482A57A /* Discovery.swift */,
+				02C2E79851502EFDE8C8B783 /* PhotoPreparation.swift */,
+				EFE8AD70370B1B814C7235E2 /* SeamLensApp.swift */,
+				D70FA186140A8DE5DFA92909 /* SearchAPI.swift */,
+			);
+			path = SeamLens;
+			sourceTree = "<group>";
+		};
+		9FEEC1FC61925B1138A54047 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				E1E0785EA0F30D0E1F058B3A /* DiscoveryTests.swift */,
+				0069C687948B142D223978E2 /* RecoveryTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		A19475628BF3D4650786BEAB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				15E748B4BAF1A169BB3A39A1 /* SeamLens.app */,
+				003C8B91658EC92B9DAF4FAD /* SeamLensTests.xctest */,
+				2757523FFC73673FA1CF6686 /* SeamLensUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AB40800AF0BDABE9911C2112 = {
+			isa = PBXGroup;
+			children = (
+				1EA204BC2477A560694BF6D2 /* archetypes */,
+				E5B873B455E9CE18AEDDBE38 /* linden-cropped-square-blouse */,
+				58BEDBFF94AD9DD9CA7063EF /* SeamLens */,
+				334CC22F285A9C0AB2F99234 /* solene-square-puff-midi-dress */,
+				9FEEC1FC61925B1138A54047 /* Tests */,
+				D503BAE5B99E78A8EB07CC32 /* UITests */,
+				B6D100CDB7B6CE8A0E945864 /* v1 */,
+				A19475628BF3D4650786BEAB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B6D100CDB7B6CE8A0E945864 /* v1 */ = {
+			isa = PBXGroup;
+			children = (
+				34B86A9375C44BD46C786141 /* budget.json */,
+				5AEF07694CCEC8B95C44DCF7 /* empty.json */,
+				6BE2118BAE3DE4BD04AE8788 /* expired.json */,
+				7C9AD7546A766409A09B7B07 /* gallery.json */,
+				BB178EA9AA5BD909C8AA342E /* limited.json */,
+				74BFF2F128A13FF2EFDCB966 /* partial.json */,
+				D4D7C3B964EA9413E6A2C55F /* refined.json */,
+				5B82420174550B929DEDD797 /* search.json */,
+			);
+			name = v1;
+			path = ../../contracts/mobile/v1;
+			sourceTree = "<group>";
+		};
+		D503BAE5B99E78A8EB07CC32 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				3649A5EDC3208DA20C357E93 /* DiscoveryUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		E5B873B455E9CE18AEDDBE38 /* linden-cropped-square-blouse */ = {
+			isa = PBXGroup;
+			children = (
+				B8CDDAB5423B8D1A6C576C93 /* view_a_cropped_square-cover.webp */,
+			);
+			name = "linden-cropped-square-blouse";
+			path = "../../public/catalog-media/atelier-sorel/linden-cropped-square-blouse";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		06DEC5867B9D992EBD904FEE /* SeamLensTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AC2D418915321C75CF3B8246 /* Build configuration list for PBXNativeTarget "SeamLensTests" */;
+			buildPhases = (
+				33D270008F8EF7B9F8C4B662 /* Sources */,
+				349E71F568CE1E2BECB9A647 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4C806EB2762874AABEAF94D9 /* PBXTargetDependency */,
+			);
+			name = SeamLensTests;
+			packageProductDependencies = (
+			);
+			productName = SeamLensTests;
+			productReference = 003C8B91658EC92B9DAF4FAD /* SeamLensTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		4E381B250CCCBAD1B3A979C0 /* SeamLens */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 221719E20E492B9827884947 /* Build configuration list for PBXNativeTarget "SeamLens" */;
+			buildPhases = (
+				539536AB09ACCA98093F178B /* Check release API origin */,
+				5A89D2566340F803F77C4BCE /* Sources */,
+				C42B8282BACB3E721F130DD9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SeamLens;
+			packageProductDependencies = (
+			);
+			productName = SeamLens;
+			productReference = 15E748B4BAF1A169BB3A39A1 /* SeamLens.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6AEE066981E727501871D43B /* SeamLensUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 25B660F2FF1BA3C87CE0D4A3 /* Build configuration list for PBXNativeTarget "SeamLensUITests" */;
+			buildPhases = (
+				084F2A56CE29E7697C0943B6 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7BB66275B81A04191657CD95 /* PBXTargetDependency */,
+			);
+			name = SeamLensUITests;
+			packageProductDependencies = (
+			);
+			productName = SeamLensUITests;
+			productReference = 2757523FFC73673FA1CF6686 /* SeamLensUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8F46EC330D3E09A7AA23FC34 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					06DEC5867B9D992EBD904FEE = {
+						ProvisioningStyle = Automatic;
+					};
+					4E381B250CCCBAD1B3A979C0 = {
+						ProvisioningStyle = Automatic;
+					};
+					6AEE066981E727501871D43B = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = 4E381B250CCCBAD1B3A979C0;
+					};
+				};
+			};
+			buildConfigurationList = 265A66280A70CC53BFA26B93 /* Build configuration list for PBXProject "SeamLens" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = AB40800AF0BDABE9911C2112;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A19475628BF3D4650786BEAB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4E381B250CCCBAD1B3A979C0 /* SeamLens */,
+				06DEC5867B9D992EBD904FEE /* SeamLensTests */,
+				6AEE066981E727501871D43B /* SeamLensUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		349E71F568CE1E2BECB9A647 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D7E633728F19864A6BDC36B6 /* budget.json in Resources */,
+				5F0CB4A42513D3A204A3A7FD /* empty.json in Resources */,
+				8B30F2B36DDF0AD3B3513B80 /* expired.json in Resources */,
+				F1AB8B779FCEAF100B7D0799 /* gallery.json in Resources */,
+				3AB6B482D52146B24B40FBA0 /* limited.json in Resources */,
+				E341C00C2624E29BA6FB02E1 /* partial.json in Resources */,
+				3BB8F05FA34DD06F1835F4E3 /* refined.json in Resources */,
+				CE707DE618CCD1A4DFB133F7 /* search.json in Resources */,
+				79088B11B113B83486AB4039 /* square-neck-puff-midi.webp in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C42B8282BACB3E721F130DD9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				16D37CA511533D2616A4FCC0 /* Assets.xcassets in Resources */,
+				5549FC4B6F9C7CBAF80C2466 /* budget.json in Resources */,
+				1DE02830903D7B6539EE9D6E /* empty.json in Resources */,
+				A3CF1EB09AC2D968D02DF09D /* expired.json in Resources */,
+				C3FA5F7A1A30E8B470311A10 /* gallery.json in Resources */,
+				9F70685C42701E92C6ABFBCF /* limited.json in Resources */,
+				C3434369B548086E01D37D09 /* partial.json in Resources */,
+				671AEEB77AF67459D068A400 /* refined.json in Resources */,
+				24983E78B761CB41E8D0EF01 /* search.json in Resources */,
+				D88D484E521AAFB903AF0670 /* square-neck-puff-midi.webp in Resources */,
+				6A837CFB6A333178565F1A3D /* view_a_cropped_square-cover.webp in Resources */,
+				4B8A6058BC19F0D7A15669FC /* view_a_puff_midi-cover.webp in Resources */,
+				2EAAF6881A1D2D04FA75F6AD /* view_a_puff_midi-flat-back.webp in Resources */,
+				E81D4942FBE60958B27C65CB /* view_a_puff_midi-flat-front.webp in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		539536AB09ACCA98093F178B /* Check release API origin */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/Scripts/check-release-origin.sh",
+			);
+			name = "Check release API origin";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "/bin/sh \"$SRCROOT/Scripts/check-release-origin.sh\"";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		084F2A56CE29E7697C0943B6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F377BB94B7BD547C810A0588 /* DiscoveryUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		33D270008F8EF7B9F8C4B662 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2B99E82DE1C0C717513DB7C7 /* DiscoveryTests.swift in Sources */,
+				78620B3079765A43347E2989 /* RecoveryTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5A89D2566340F803F77C4BCE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				78718A8EF902E5E7786A77F0 /* Discovery.swift in Sources */,
+				583D69CC2A92E70CAEFD110C /* PhotoPreparation.swift in Sources */,
+				DA0818A538608C032858D81F /* SeamLensApp.swift in Sources */,
+				41723765000E5B99053154D1 /* SearchAPI.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4C806EB2762874AABEAF94D9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4E381B250CCCBAD1B3A979C0 /* SeamLens */;
+			targetProxy = 0F379FA08C33270BABC58D4E /* PBXContainerItemProxy */;
+		};
+		7BB66275B81A04191657CD95 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4E381B250CCCBAD1B3A979C0 /* SeamLens */;
+			targetProxy = 20D8639632CE0DE9CBFB064D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		128205DA5E9F3E30C2F9A55F /* Fixture */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = SeamLens/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.seamlens.mobile.dev;
+				SDKROOT = iphoneos;
+				SEAMLENS_MODE = Fixture;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Fixture;
+		};
+		12B563CC19E9E738DD07598C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.seamlens.mobile.dev.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SeamLens;
+			};
+			name = Release;
+		};
+		1EEB3B076F1827D3852ED8FE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.seamlens.mobile.dev.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SeamLens.app/SeamLens";
+			};
+			name = Release;
+		};
+		1F941C8F402E3B041E0FEF3E /* Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.seamlens.mobile.dev.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SeamLens;
+			};
+			name = Staging;
+		};
+		2B991EABBB604450000C2312 /* Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.seamlens.mobile.dev.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SeamLens.app/SeamLens";
+			};
+			name = Staging;
+		};
+		2D2CDC070F2106B7C87D4A42 /* Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				EXCLUDED_SOURCE_FILE_NAMES = "*.json *.webp";
+				INFOPLIST_FILE = SeamLens/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.seamlens.mobile.dev;
+				SDKROOT = iphoneos;
+				SEAMLENS_MODE = Staging;
+				SEAMLENS_ORIGIN = "http://127.0.0.1:3100";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Staging;
+		};
+		5D6E75061264623E8DF70867 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				EXCLUDED_SOURCE_FILE_NAMES = "*.json *.webp";
+				INFOPLIST_FILE = SeamLens/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.seamlens.mobile.dev;
+				SDKROOT = iphoneos;
+				SEAMLENS_MODE = Production;
+				SEAMLENS_ORIGIN = "";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5DE2646E3E9896DF23FFA70D /* Fixture */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Fixture;
+		};
+		750C9BC7847F466B3B2C317D /* Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Staging;
+		};
+		B7570FC95E000D60EE03FABF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E02C58EE7E2C067033AC1C57 /* Fixture */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.seamlens.mobile.dev.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SeamLens;
+			};
+			name = Fixture;
+		};
+		FDB9F8006DB8648375271C2D /* Fixture */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.seamlens.mobile.dev.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SeamLens.app/SeamLens";
+			};
+			name = Fixture;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		221719E20E492B9827884947 /* Build configuration list for PBXNativeTarget "SeamLens" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				128205DA5E9F3E30C2F9A55F /* Fixture */,
+				5D6E75061264623E8DF70867 /* Release */,
+				2D2CDC070F2106B7C87D4A42 /* Staging */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Fixture;
+		};
+		25B660F2FF1BA3C87CE0D4A3 /* Build configuration list for PBXNativeTarget "SeamLensUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E02C58EE7E2C067033AC1C57 /* Fixture */,
+				12B563CC19E9E738DD07598C /* Release */,
+				1F941C8F402E3B041E0FEF3E /* Staging */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Fixture;
+		};
+		265A66280A70CC53BFA26B93 /* Build configuration list for PBXProject "SeamLens" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5DE2646E3E9896DF23FFA70D /* Fixture */,
+				B7570FC95E000D60EE03FABF /* Release */,
+				750C9BC7847F466B3B2C317D /* Staging */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Fixture;
+		};
+		AC2D418915321C75CF3B8246 /* Build configuration list for PBXNativeTarget "SeamLensTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FDB9F8006DB8648375271C2D /* Fixture */,
+				1EEB3B076F1827D3852ED8FE /* Release */,
+				2B991EABBB604450000C2312 /* Staging */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Fixture;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8F46EC330D3E09A7AA23FC34 /* Project object */;
+}

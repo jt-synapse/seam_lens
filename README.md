@@ -2,6 +2,18 @@
 
 SeamLens matches a garment photo to sewing patterns from approved makers using construction details such as neckline, sleeve and silhouette. Start at `/` with a garment photo, direct image URL or sample silhouette. At `/search`, refine matches by garment part, measurements, fabric, format and skill level. Curators manage the catalog at `/admin`. The offline benchmark is available. Public release acceptance is pending the permissioned staging catalog and human-graded queries. [Implementation checklist](docs/superpowers/plans/2026-11-22-seamlens-studio-v1.md#implementation-checklist)
 
+## Run the native apps
+
+Open the [iOS guide](mobile/ios/README.md) or [Android guide](mobile/android/README.md) to build the native client. Start with the synthetic fixture on each platform. For real photo matching, point the staging clients at the same HTTPS SeamLens deployment, configure its Supabase and Gemini services, and publish eligible pattern views with the live embedding model. The signing team and store accounts belong to the eventual publisher.
+
+To capture expected rankings for a two-device comparison, run the command below with the staging origin and an active sample slug. Omitting the slug selects the first active sample. The command reads the gallery, starts a sample search, switches focus in the same session and prints the ordered pattern, view and size-edition identifiers. Use the same focus and filters on both phones, then compare their displayed order and maker destinations. The command uses public API requests and requires no database password or Gemini key.
+
+```sh
+bun run eval:mobile-reference "$SEAMLENS_STAGING_URL" "$SAMPLE_SLUG"
+```
+
+The [mobile implementation strategy](docs/superpowers/plans/2026-12-03-native-mobile-strategy.md) covers device acceptance, real-photo quality, publisher handoff and release criteria.
+
 ## Show Steph the app locally
 
 From the checkout that contains this README, start Docker and run:
